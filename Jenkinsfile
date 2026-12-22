@@ -22,7 +22,7 @@ pipeline {
         stage("deploy") {
             steps {
                 script {
-                    echo "Deploy the application..."
+                    echo "Deploying the application..."
 
                 }
             }
