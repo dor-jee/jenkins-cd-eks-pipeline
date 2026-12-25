@@ -52,7 +52,7 @@ pipeline {
             steps {
                 script {
                     withCredentials([usernamePassword(credentialsId: "gitlab-token", usernameVariable: "USER", passwordVariable: "PASS")]) {
-                        sh 'git remote set-url origin "https://${USER}:${PASS}@github.com/dor-jee/jenkins-cd-eks-pipeline.git"'
+                        sh 'git remote set-url origin "https://${USER}:${PASS}@gitlab.com/cloudbuildops/jenkins-cd-eks-pipeline.git"'
                         sh 'git add .'
                         sh 'git commit -m "ci: version bump"'
                         sh 'git push origin HEAD:version-bump'
