@@ -51,7 +51,7 @@ pipeline {
         stage("commit version update") {
             steps {
                 script {
-                    withCredentials([usernamePassword(credentialsId: "github-token", usernameVariable: "USER", passwordVariable: "PASS")]) {
+                    withCredentials([usernamePassword(credentialsId: "gitlab-token", usernameVariable: "USER", passwordVariable: "PASS")]) {
                         sh 'git remote set-url origin "https://${USER}:${PASS}@github.com/dor-jee/jenkins-cd-eks-pipeline.git"'
                         sh 'git add .'
                         sh 'git commit -m "ci: version bump"'
