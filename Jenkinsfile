@@ -3,18 +3,18 @@
 pipeline {   
     agent any
     stages {
-        stage("test") {
+        stage("build app") {
             steps {
                 script {
-                    echo "Testing the application..."
+                    echo "build the application..."
 
                 }
             }
         }
-        stage("build") {
+        stage("build image") {
             steps {
                 script {
-                    echo "Building the application..."
+                    echo "Build image..."
                 }
             }
         }
@@ -22,7 +22,7 @@ pipeline {
         stage("deploy") {
             steps {
                 script {
-                    echo "Deploy the application..."
+                    echo "Deploying the application..."
 
                 }
             }
